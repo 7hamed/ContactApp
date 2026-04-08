@@ -87,6 +87,7 @@ namespace WinForm_PresentationLayer
                 pbImage.Load(_Contact.ImagePath);
             else
                 pbImage.Image = null;
+
         }
 
         private void _LoadDataForm()
